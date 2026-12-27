@@ -262,11 +262,11 @@ anurag
 $USER
 ```
 
-|Sequence|	Meaning|
+|Sequence|Meaning|
 |---|-
 |\n|	Newline|
 |\t|	Horizontal tab|
 |\r|	Carriage return|
 |\b|	Backspace|
 |\a|	Alert|
-|\\|	Literal backslash|
+|\\       |	Literal backslash
