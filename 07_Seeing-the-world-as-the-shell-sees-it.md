@@ -136,6 +136,7 @@ steel_10 steel_20 steel_40 aluminium_10 aluminium_20 aluminium_40
 
 ![alt text](images/image-20.png)
 
+
 ## 7.6 Parameter expansion
 - Bash allows us to store information inside variables.
 
